@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreatorHub | All-in-One Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: white; }
+        .tool-card { 
+            background: #1e293b; 
+            border: 1px solid #334155; 
+            transition: all 0.3s ease;
+        }
+        .tool-card:hover { 
+            transform: translateY(-5px); 
+            border-color: #38bdf8;
+            box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <header class="py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+            One Dashboard. 5 Powerful Tools.
+        </h1>
+        <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+            Everything you need to create, launch, and scale your digital presence in one place.
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pb-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="tool-card p-6 rounded-2xl">
+                <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-4">
+                    <i class="fas fa-pen-nib text-blue-400 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Content Generator</h3>
+                <p class="text-gray-400 text-sm mb-4">AI-powered posts for IG, Twitter, and TikTok.</p>
+                <ul class="text-sm space-y-2 text-gray-300">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Casual & Professional Modes</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>3 Instant Drafts</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>One-Click Copy</li>
+                </ul>
+            </div>
+
+            <div class="tool-card p-6 rounded-2xl">
+                <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-4">
+                    <i class="fas fa-video text-purple-400 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Script Writer</h3>
+                <p class="text-gray-400 text-sm mb-4">Professional scripts for short-form video.</p>
+                <ul class="text-sm space-y-2 text-gray-300">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Hook, Intro, CTA formula</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Visual & Music Cues</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>TikTok & Reels Optimized</li>
+                </ul>
+            </div>
+
+            <div class="tool-card p-6 rounded-2xl">
+                <div class="w-12 h-12 bg-pink-500/20 rounded-lg flex items-center justify-center mb-4">
+                    <i class="fas fa-envelope-open-text text-pink-400 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Email Sequence Builder</h3>
+                <p class="text-gray-400 text-sm mb-4">Automated high-converting funnels.</p>
+                <ul class="text-sm space-y-2 text-gray-300">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Welcome, Launch & Nurture</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Up to 7-Day Sequences</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Full Copy & Subject Lines</li>
+                </ul>
+            </div>
+
+            <div class="tool-card p-6 rounded-2xl lg:col-span-2">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-orange-500/20 rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-rocket text-orange-400 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">30-Day Launch Planner</h3>
+                        <p class="text-gray-400 text-sm mb-4">Your step-by-step roadmap to a successful launch.</p>
+                    </div>
+                    <div class="hidden sm:block text-right text-xs text-gray-500">
+                        Pre-Launch • Launch • Post-Launch
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+                    <ul class="text-sm space-y-2 text-gray-300">
+                        <li><i class="fas fa-calendar-alt text-orange-400 mr-2"></i>Daily Action Checklist</li>
+                        <li><i class="fas fa-lightbulb text-orange-400 mr-2"></i>Specific Content Ideas</li>
+                    </ul>
+                    <ul class="text-sm space-y-2 text-gray-300">
+                        <li><i class="fas fa-chart-line text-orange-400 mr-2"></i>KPI Goal Tracking</li>
+                        <li><i class="fas fa-tasks text-orange-400 mr-2"></i>Task Management System</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tool-card p-6 rounded-2xl">
+                <div class="w-12 h-12 bg-emerald-500/20 rounded-lg flex items-center justify-center mb-4">
+                    <i class="fas fa-chart-pie text-emerald-400 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Analytics Dashboard</h3>
+                <p class="text-gray-400 text-sm mb-4">Track growth and revenue potential.</p>
+                <ul class="text-sm space-y-2 text-gray-300">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Reach & Revenue Forecast</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Industry Benchmarking</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Actionable Insights</li>
+                </ul>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
+
